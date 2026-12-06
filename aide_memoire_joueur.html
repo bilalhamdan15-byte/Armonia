@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armonia — Aide-mémoire du joueur</title>
+<style>
+ :root{--bg:#1a1a2e;--paper:#2a2a3e;--primary:#c9a85a;--accent:#d97c47;--text:#f4e8d0;--muted:#9a8a7a;--border:#3a3a4e;--danger:#c44040;--success:#5aa850}
+ *{box-sizing:border-box} body{font-family:Georgia,serif;background:var(--bg);color:var(--text);margin:0;padding:20px;line-height:1.45;font-size:14px}
+ .wrap{max-width:1000px;margin:0 auto}
+ a.back{color:var(--muted);text-decoration:none;font-size:13px} a.back:hover{color:var(--primary)}
+ .print-btn{position:fixed;bottom:18px;right:70px;z-index:9999;background:var(--accent);color:#1a1a2e;border:none;border-radius:24px;padding:10px 16px;font:inherit;font-weight:bold;cursor:pointer;box-shadow:0 3px 12px #0007}
+ h1{color:var(--primary);font-size:26px;letter-spacing:2px;margin:10px 0 2px;text-align:center}
+ .sub{color:var(--muted);font-style:italic;text-align:center;margin-bottom:14px;font-size:13px}
+ .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .box{background:var(--paper);border:1px solid var(--border);border-radius:8px;padding:8px 12px;break-inside:avoid}
+ .box.full{grid-column:1/-1}
+ h2{color:var(--accent);font-size:15px;margin:0 0 4px;border-bottom:1px solid var(--border);padding-bottom:3px}
+ table{width:100%;border-collapse:collapse;font-size:12.5px} th,td{text-align:left;padding:2px 6px;border-bottom:1px solid var(--border)} th{color:var(--primary);font-size:10px;text-transform:uppercase} td.c,th.c{text-align:center;white-space:nowrap}
+ .key{background:#20281f;border-left:4px solid var(--success);padding:4px 8px;margin:4px 0;font-size:13px;border-radius:0 6px 6px 0}
+ ul{margin:3px 0;padding-left:18px} li{margin:1px 0}
+ p{margin:3px 0}
+ .foot{text-align:center;color:var(--muted);font-size:11px;margin-top:10px}
+ @media (max-width:700px){.grid{grid-template-columns:1fr}}
+ @media print{
+   @page{size:A4;margin:8mm}
+   body{background:#fff;color:#111;padding:0;font-size:10.5px;line-height:1.3} .print-btn,a.back{display:none}
+   h1,h2{color:#111} h1{font-size:20px;margin:0} .sub{margin-bottom:6px}
+   .box{background:#fff;border-color:#999;padding:5px 8px} .key{background:#f2f2f2;border-color:#333}
+   th{color:#111} table{font-size:10px} :root{--border:#bbb;--muted:#555;--text:#111}
+   .grid{gap:6px}
+ }
+</style>
+<link rel="stylesheet" href="theme.css"><script>document.documentElement.dataset.theme=(function(){try{return localStorage.getItem("armonia_theme")}catch(e){return null}})()||"dark";</script><script src="theme.js" defer></script></head>
+<body><div class="wrap">
+<a class="back" href="index.html">← Retour au sommaire</a>
+<button class="print-btn" onclick="window.print()">🖨️ Imprimer / PDF</button>
+
+<h1>⚜ ARMONIA — Aide-mémoire du joueur</h1>
+<div class="sub">Règles v1.1 · une page · tout le détail est dans le <a href="livret_regles.html">livret</a></div>
+
+<div class="grid">
+
+<div class="box">
+<h2>🎲 Le jet de dés</h2>
+<div class="key"><b>1d20 + Caractéristique + Spécialité</b> contre le <b>DD</b> fixé par le MJ.</div>
+<p>La spécialité (+1, +2, +3) ne compte que <b>si elle s'applique</b> à l'action.</p>
+<table>
+<tr><td class="c"><b>1 naturel</b></td><td>Échec critique : tu rates + complication grave</td></tr>
+<tr><td class="c">&lt; DD</td><td>Échec</td></tr>
+<tr><td class="c">DD à DD+1</td><td>Réussite à l'arraché (avec un prix)</td></tr>
+<tr><td class="c">+2 à +5</td><td>Pleine réussite</td></tr>
+<tr><td class="c">+6 à +9</td><td>Réussite éclatante (bonus)</td></tr>
+<tr><td class="c">+10 et +</td><td>Coup d'éclat</td></tr>
+<tr><td class="c"><b>20 naturel</b></td><td>Réussite critique + bonus</td></tr>
+</table>
+<p>DD : 5 très facile · 10 facile · 15 standard · 20 difficile · 25 très difficile · 30 héroïque. Si ton bonus ≥ DD − 1, c'est réussi sans jet.</p>
+</div>
+
+<div class="box">
+<h2>⚡ Leviers : un seul par jet</h2>
+<ul>
+<li><b>Pousser</b> : +5, mais conséquence aggravée en cas d'échec (pas avec une spécialité).</li>
+<li><b>Éther</b> : 2 Éther pour +5 à un jet physique ou +5 aux dégâts.</li>
+<li><b>Écho</b> : 1 Point d'Écho pour +5 à un jet.</li>
+</ul>
+<h2 style="margin-top:8px">💠 Points d'Écho</h2>
+<p>Départ 3, plafond 5. 1 Écho : +5 à un jet · réactiver une spécialité · <b>second souffle</b> (rester à 1 PV à 0 PV, 1×/scène) · peser sur la fiction.</p>
+<p><b>Regagner</b> : tenir ta <b>Promesse</b> dans une scène clé, ou jouer ta <b>Contrepartie</b> quand le MJ l'invoque.</p>
+</div>
+
+<div class="box">
+<h2>❤️ Tes chiffres (niveau N)</h2>
+<ul>
+<li><b>PV</b> = 10 + CON×2 + 2×(N − 1)</li>
+<li><b>Éther</b> = 3 + INT + CON + (N − 1)</li>
+<li><b>Défense</b> = 10 + DEX + armure (légère +1, moyenne +2, lourde +3, bouclier +2)</li>
+<li><b>Initiative</b> = 1d20 + DEX</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>⚔️ Combat</h2>
+<p><b>Par tour</b> : 1 action + 1 mouvement + 1 action mineure.</p>
+<p><b>Attaque</b> : 1d20 + carac (contact FOR · distance DEX · sort INT + Affinité) contre la <b>Défense</b>.</p>
+<p><b>Dégâts</b> : dague 1d4 · légère 1d6 · moyenne 1d8 · lourde 1d10 (−1 init) · arc 1d6–1d8 — <b>+ carac</b>, et <b>+1 aux niveaux 4, 7 et 10</b>.</p>
+<p><b>Posture défensive</b> : +5 Défense. <b>Viser</b> : +3. À 0 PV : à terre, 3 tours avant la mort (Médecine DD 12 ou soin pour stabiliser).</p>
+</div>
+
+<div class="box">
+<h2>🔥 Magie de Sens</h2>
+<p>Jet : <b>1d20 + INT + Affinité</b> ; les dégâts ajoutent l'<b>Affinité</b>. Éther dépensé même en cas d'échec.</p>
+<table>
+<tr><th>Palier</th><th class="c">DD</th><th class="c">Éther</th><th class="c">Dégâts</th><th class="c">Niveau</th></tr>
+<tr><td>Mineur</td><td class="c">10</td><td class="c">1</td><td class="c">1d4</td><td class="c">1</td></tr>
+<tr><td>Standard</td><td class="c">15</td><td class="c">2</td><td class="c">2d6</td><td class="c">1</td></tr>
+<tr><td>Puissant</td><td class="c">20</td><td class="c">4</td><td class="c">3d6</td><td class="c">3</td></tr>
+<tr><td>Spectaculaire</td><td class="c">25</td><td class="c">8</td><td class="c">4d8</td><td class="c">6</td></tr>
+</table>
+<p>Zone ou durée = palier au-dessus. Effet maintenu : 1 Éther/tour ; si tu es touché, Volonté DD 10 + dégâts. Soins (Chaos) : léger DD 12 · 1d6 · 2É — moyen DD 15 · 2d6 · 4É — majeur DD 18 · 3d6 · 6É.</p>
+</div>
+
+<div class="box">
+<h2>📜 Script · 🗣️ Mots · ☠️ Surcharge</h2>
+<p><b>Script</b> : tu inscris des symboles sur un objet ; l'Éther se paie <b>une fois à l'inscription</b>, ensuite chaque charge est gratuite et sans concentration.</p>
+<p><b>Mots primordiaux</b> : on ne les achète pas, on les découvre en jeu (Chaos +1 minimum). Jet : 1d20 + INT + Chaos + <b>Arcanes</b> — DD 15 / 20 / 25, soit 4 / 8 / 16 Éther. Un 1 naturel = 1d6 dégâts + 3 Surcharges.</p>
+<p><b>Surcharge</b> : dépasser ton Éther = −1 à tous les jets pendant 24 h par point ; 5 points = coma de 3 jours. Récupération : 50 % en 1 h de repos, 100 % la nuit.</p>
+</div>
+
+<div class="box full">
+<h2>📈 Monter de niveau (de 1 à 10, tout le groupe ensemble)</h2>
+<p><b>À chaque niveau</b> : +2 PV et +1 Éther automatiques, plus <b>1 point de progrès</b> : +1 rang de spécialité (une nouvelle = rang I) <b>ou</b> +1 affinité <b>ou</b> +1 caractéristique pour 2 points.
+<b>Plafonds</b> : caractéristique +5 · spécialité rang III · affinité +5 · Écho 5. Sorts Puissants dès le niveau 3, Spectaculaires dès le niveau 6. Mots et symboles se gagnent en jeu.</p>
+</div>
+
+</div>
+<p class="foot">Armonia — Aide-mémoire v1.1 · Système Bilal · 2026 · Astuce : <b>Ctrl+P</b> pour imprimer sur une page A4.</p>
+</div></body></html>

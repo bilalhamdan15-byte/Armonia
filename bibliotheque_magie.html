@@ -324,23 +324,24 @@ footer {
 
 <div class="ether-box">
   <h2>🔋 Réserve d'Éther</h2>
-  <div class="formule">Réserve max = 3 + INT + CON</div>
+  <div class="formule">Réserve max = 3 + INT + CON + (niveau − 1)</div>
   <ul>
-    <li>PJ normaux : entre 3 et 9 points</li>
+    <li>PJ de niveau 1 : entre 3 et 9 points ; <strong>+1 Éther par niveau</strong> gagné (jusqu'à +9 au niveau 10)</li>
     <li><strong>Récupération</strong> : complète après une nuit, moitié après 1 h de repos calme</li>
     <li><strong>Surcharge</strong> : si tu dépenses plus que ta réserve, tu prends des points de <em>Surcharge</em> (−1 à tous les jets pendant 24 h par point)</li>
     <li><strong>5 Surcharges</strong> = <strong>coma de 3 jours</strong> (référence Damaïr dans le livre 2)</li>
   </ul>
   <h3 style="color:var(--chaos); margin-top:14px;">Renforcement physique magique</h3>
   <ul>
-    <li><strong>1 Éther</strong> → +5 à un jet physique (avant le lancer)</li>
+    <li><strong>2 Éther</strong> → +5 à un jet physique (avant le lancer)</li>
     <li><strong>2 Éther</strong> → +5 dégâts sur une attaque réussie</li>
+    <li><strong>Un seul levier par jet</strong> (Pousser, Éther ou Écho) : ils ne se cumulent pas.</li>
   </ul>
 </div>
 
 <h2 class="section-title">🔥 Magie de Sens — Élémentaire & Intuitive</h2>
 
-<p style="font-size:14px; line-height:1.6;">Accessible à tous selon l'<strong>affinité</strong>. Demande concentration. Cinq éléments existent. À la création, le PJ répartit <strong>6 points d'Affinité</strong> (max +3 par élément, peut descendre à −2 sur un élément).</p>
+<p style="font-size:14px; line-height:1.6;">Accessible à tous selon l'<strong>affinité</strong>. Cinq éléments existent. À la création, le PJ répartit <strong>6 points d'Affinité</strong> (max +3 par élément, peut descendre à −2 sur un élément).</p>
 
 <h3 class="subsection-title">Les 5 affinités élémentaires</h3>
 
@@ -373,19 +374,20 @@ footer {
 </div>
 
 <h3 class="subsection-title">Jet de magie de Sens</h3>
-<p style="font-size:14px;"><strong>1d20 + INT + Affinité élément vs DD</strong></p>
+<p style="font-size:14px;"><strong>1d20 + INT + Affinité élément vs DD</strong> · les dégâts d'un sort ajoutent l'<strong>Affinité</strong> de l'élément (boule de feu = 2d6 + Affinité).</p>
 
 <table class="dd-table">
   <thead>
-    <tr><th>Puissance du sort</th><th>DD</th><th>Coût Éther</th></tr>
+    <tr><th>Puissance du sort</th><th>DD</th><th>Coût Éther</th><th>Niveau mini</th></tr>
   </thead>
   <tbody>
-    <tr><td>Mineur — étincelle, mèche, brise</td><td>10</td><td>1</td></tr>
-    <tr><td>Standard — boule de feu, vague, pieu</td><td>15</td><td>2</td></tr>
-    <tr><td>Puissant — mur élémentaire, vortex</td><td>20</td><td>4</td></tr>
-    <tr><td>Spectaculaire — tornade, geyser, dragon de flammes</td><td>25</td><td>8</td></tr>
+    <tr><td>Mineur — étincelle, mèche, brise</td><td>10</td><td>1</td><td>1</td></tr>
+    <tr><td>Standard — boule de feu, vague, pieu</td><td>15</td><td>2</td><td>1</td></tr>
+    <tr><td>Puissant — mur élémentaire, vortex</td><td>20</td><td>4</td><td>3</td></tr>
+    <tr><td>Spectaculaire — tornade, geyser, dragon de flammes</td><td>25</td><td>8</td><td>6</td></tr>
   </tbody>
 </table>
+<p style="font-size:13px; margin-top:8px;"><strong>Palier final</strong> : le niveau mini se compte après les modificateurs de zone ou de durée (un Standard en zone devient Puissant : niveau 3 minimum). <strong>Concentration</strong> : un effet instantané ne demande rien ; un effet maintenu (mur, aura) coûte <strong>1 Éther par tour</strong>, et si tu subis des dégâts, jet de <strong>Volonté DD 10 + dégâts</strong> pour le garder.</p>
 
 <h3 class="subsection-title">Sous-cas Chaos — Soins</h3>
 <table class="dd-table">
@@ -401,9 +403,9 @@ footer {
 
 <h2 class="section-title">📜 Magie Script — Symboles & Composition</h2>
 
-<p style="font-size:14px; line-height:1.6;">Inscription de <strong>symboles sur un support</strong> (bâton, brassard, peau, sol, parchemin). Le script est activé en dépensant de l'Éther. <strong>Pas besoin de concentration</strong> à l'activation, mais le <strong>coût Éther est élevé</strong> et la composition est l'enjeu.</p>
+<p style="font-size:14px; line-height:1.6;">Inscription de <strong>symboles sur un support</strong> (bâton, brassard, peau, sol, parchemin). L'<strong>Éther se paie une seule fois, à l'inscription</strong> ; ensuite chaque charge est gratuite. <strong>Pas besoin de concentration</strong> à l'activation, mais le coût d'inscription est élevé et la composition est l'enjeu. Le Script est la magie de <em>préparation</em>, le Sens celle de l'<em>instant</em>.</p>
 
-<p style="font-size:14px;">À la création, un PJ connaît <strong>2 symboles</strong> au choix. Un <strong>Ingénieur en connaît 4</strong>, plus 3 bonus de classe. Apprendre un nouveau symbole en jeu coûte de l'XP et nécessite un maître ou un manuscrit.</p>
+<p style="font-size:14px;">À la création, un PJ connaît <strong>2 symboles</strong> au choix. Un <strong>Ingénieur en connaît 4</strong>, plus 3 bonus de classe. Un nouveau symbole se gagne en jeu (maître ou manuscrit), pas avec les points de progrès.</p>
 
 <h3 class="subsection-title">Les 15 symboles de base</h3>
 
@@ -438,8 +440,8 @@ footer {
 <table class="dd-table">
   <thead><tr><th>Action</th><th>Jet</th><th>Coût Éther</th><th>Note</th></tr></thead>
   <tbody>
-    <tr><td><strong>Script pré-inscrit</strong> (atelier, 1h/symbole)</td><td>1d20 + INT + Arcanes vs DD 10 + 3 par symbole au-delà du 1er</td><td>1/symbole investi définitivement</td><td>Échec = matériel & éther perdus</td></tr>
-    <tr><td><strong>Activation d'un script pré-inscrit</strong></td><td>—</td><td>nb de symboles</td><td>Action gratuite si porté · 1 charge consommée</td></tr>
+    <tr><td><strong>Script pré-inscrit</strong> (atelier, 1h/symbole)</td><td>1d20 + INT + Arcanes vs DD 10 + 3 par symbole au-delà du 1er</td><td>1/symbole, payé une fois à l'inscription</td><td>Échec = matériel & éther perdus</td></tr>
+    <tr><td><strong>Activation d'un script pré-inscrit</strong></td><td>—</td><td>0 (déjà payé)</td><td>Action gratuite si porté · 1 charge consommée</td></tr>
     <tr><td><strong>Script spontané</strong> (combat, max 3 symboles)</td><td>1d20 + INT + Arcanes vs DD 10 + 3 par symbole</td><td>nb symboles + 1 Éther</td><td>Matière malléable requise · usage unique</td></tr>
   </tbody>
 </table>
@@ -449,7 +451,7 @@ footer {
 <h3 class="subsection-title">⚙️ Bonus de la classe Ingénieur</h3>
 <ul style="font-size:14px; line-height:1.6;">
   <li>Connaît <strong>3 symboles bonus</strong> dès la création (total : 4 de base + 3 = 7)</li>
-  <li><strong>−1 Éther</strong> sur activation de ses propres scripts (minimum 1)</li>
+  <li><strong>−1 Éther</strong> à l'inscription de ses propres scripts (minimum 1)</li>
   <li><strong>Œil de l'artisan</strong> : identifie les symboles d'un script étranger</li>
   <li>Peut <strong>recharger</strong> un script épuisé (moitié du coût initial)</li>
   <li>À haut niveau : <strong>artefacts permanents</strong> + cristaux jumeaux (OMI)</li>
@@ -554,7 +556,7 @@ footer {
 </ul>
 
 <h3 class="subsection-title">Lancer un mot</h3>
-<p style="font-size:14px;"><strong>Action principale · 1d20 + INT + Affinité Chaos vs DD</strong></p>
+<p style="font-size:14px;"><strong>Action principale · 1d20 + INT + Affinité Chaos + Arcanes vs DD</strong></p>
 <table class="dd-table">
   <thead><tr><th>Niveau</th><th>DD</th><th>Coût Éther</th></tr></thead>
   <tbody>
@@ -627,19 +629,6 @@ footer {
     <li><strong>Magie de Sens, 1 naturel</strong> : <em>retour de magie</em> — l'effet est doublé mais hors de contrôle (cible aléatoire, durée aléatoire, etc.).</li>
     <li><strong>Mot primordial bien prononcé</strong> : vibration ressentie alentour. Bêtes magiques et esprits réagissent. Nœuds du Monde proches peuvent s'éveiller. <em>Les Veilleurs le sentent.</em></li>
   </ul>
-</div>
-
-<h2 class="section-title">🎲 Hooks de campagne magiques</h2>
-
-<div class="intro-box" style="border-left-color: var(--chaos);">
-  <p>• Un PJ <strong>rêve d'un mot</strong> inconnu — qui parle dans son sommeil ? Que veut cette voix ?</p>
-  <p>• Un <strong>manuscrit ancien</strong> contient un 9e mot primordial. Mais quelqu'un d'autre le cherche aussi.</p>
-  <p>• Un Ingénieur PJ tente de <strong>graver un mot primordial dans un script</strong> — projet épique, plusieurs sessions, fin de campagne.</p>
-  <p>• Un script spontané d'un PJ rate critiquement — la matière inscrite se met à <strong>parler</strong>.</p>
-  <p>• Un PJ approche un <strong>Nœud du Monde</strong> et entend la voix d'un mot non-encore appris. Recevra-t-il le don ?</p>
-  <p>• Quelqu'un (Garance ? Vœnir ?) a découvert comment <strong>voler une affinité</strong> par rituel sanglant.</p>
-  <p>• Un <strong>artefact pré-Rupture</strong> contient une <em>réserve d'Éther brut</em> — bénédiction ou drogue ?</p>
-  <p>• L'<strong>artefact de la Tour du Renouveau</strong> est en fait un mot primordial gravé à perpétuité — qui le prononcerait à l'envers ?</p>
 </div>
 
 <footer>

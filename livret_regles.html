@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Armonia — Livret de règles v1.0</title>
+<title>Armonia — Livret de règles v1.1</title>
 <style>
  :root{--bg:#1a1a2e;--paper:#2a2a3e;--primary:#c9a85a;--accent:#d97c47;--text:#f4e8d0;--muted:#9a8a7a;--border:#3a3a4e;--danger:#c44040;--success:#5aa850;--info:#5a8ec9;--mystere:#b088c8}
  *{box-sizing:border-box} body{font-family:Georgia,serif;background:var(--bg);color:var(--text);margin:0;padding:24px;line-height:1.55}
@@ -31,7 +31,7 @@
 <a class="back" href="index.html">← Retour au sommaire</a>
 <button class="print-btn" onclick="window.print()">🖨️ Imprimer / PDF</button>
 
-<header class="book"><h1>⚜ ARMONIA</h1><div class="sub">Livret de règles — version 1.0</div></header>
+<header class="book"><h1>⚜ ARMONIA</h1><div class="sub">Livret de règles — version 1.1</div></header>
 
 <div class="card toc">
 <b>Sommaire</b>
@@ -41,7 +41,7 @@
 <a href="#combat">4 · Le combat</a>
 <a href="#magie">5 · La magie</a>
 <a href="#echo">6 · Points d'Écho</a>
-<a href="#xp">7 · Progression (XP)</a>
+<a href="#xp">7 · Progression (niveaux)</a>
 <a href="#corruption">8 · La corruption</a>
 </div>
 
@@ -61,7 +61,8 @@
 </table>
 <h3>Échelle des difficultés (le MJ fixe)</h3>
 <p>Très facile <b>5</b> · Facile <b>10</b> · Standard <b>15</b> · Difficile <b>20</b> · Très difficile <b>25</b> · Héroïque <b>30</b>.<br>
-<b>Calibrer sur le perso :</b> DD ≈ 11 + son bonus pour un défi juste (~60 %). On ne lance pas si c'est acquis d'avance ni impossible.</p>
+<b>Calibrer sur le perso :</b> DD ≈ 11 + son bonus pour un défi juste (~60 %).</p>
+<p class="key"><b>On ne lance pas (règle obligatoire) :</b> si ton bonus total est ≥ DD − 1, c'est une <b>réussite automatique</b> ; si même un 19 ne suffit pas à atteindre le DD, <b>il n'y a pas de jet</b> (c'est impossible, ou ça demande un levier : Éther, Écho, Pousser).</p>
 </div>
 
 <h2 id="creation">2 · Créer un personnage</h2>
@@ -69,17 +70,18 @@
 <ol>
 <li><b>Concept</b> — une phrase : qui es-tu ?</li>
 <li><b>Race</b> — donne des affinités et des traits gratuits (voir la bibliothèque des Races).</li>
-<li><b>Caractéristiques</b> — 6 (FOR, DEX, CON, INT, SAG, CHA). Réparti <b>8 points</b>, max <b>+3</b> à la création (monte à +5 via l'XP). <i>FOR</i> force · <i>DEX</i> agilité, visée · <i>CON</i> vigueur · <i>INT</i> savoir, magie · <i>SAG</i> perception, volonté & sang-froid · <i>CHA</i> présence, social.</li>
-<li><b>Spécialités</b> — choisis-en <b>3</b> (rangs I ou II ; le rang III s'obtient via l'XP).</li>
-<li><b>Affinités magiques</b> — 5 éléments, −2 à +3, réparti <b>6 points</b>.</li>
+<li><b>Caractéristiques</b> — 6 (FOR, DEX, CON, INT, SAG, CHA). Réparti <b>8 points</b>, max <b>+3</b> à la création (monte à +5 via les niveaux). <i>FOR</i> force · <i>DEX</i> agilité, visée · <i>CON</i> vigueur · <i>INT</i> savoir, magie · <i>SAG</i> perception, volonté & sang-froid · <i>CHA</i> présence, social.</li>
+<li><b>Spécialités</b> — choisis-en <b>3</b> (rangs I ou II ; le rang III s'obtient via les niveaux).</li>
+<li><b>Affinités magiques</b> — 5 éléments, −2 à +3, réparti <b>6 points</b> (monte jusqu'à +5 via les niveaux).</li>
 <li><b>Stats dérivées</b> (calculées) :
   <ul>
-    <li><b>Vitalité (PV)</b> = 10 + CON×2</li>
-    <li><b>Éther</b> = 3 + INT + CON</li>
+    <li><b>Vitalité (PV)</b> = 10 + CON×2 + 2×(niveau − 1)</li>
+    <li><b>Éther</b> = 3 + INT + CON + (niveau − 1)</li>
     <li><b>Défense</b> = 10 + DEX + armure</li>
     <li><b>Initiative</b> = 1d20 + DEX</li>
   </ul></li>
 <li><b>Points d'Écho</b> — départ 3, plafond 5. Écris une <b>Promesse</b>.</li>
+<li><b>Niveau</b> — on commence au <b>niveau 1</b> (voir « Progression »).</li>
 </ol>
 <p class="key">Une <b>Contrepartie</b> (défaut) offre une spécialité de plus — et rapporte de l'Écho quand le MJ l'invoque en jeu.</p>
 </div>
@@ -88,7 +90,7 @@
 <div class="card">
 <p>« Compétence » (large) et « spécialité » (étroite) sont <b>la même mécanique</b> : un bonus contextuel de <b>+1 (formé)</b>, <b>+2 (maîtrisé)</b> ou <b>+3 (expert)</b>, ajouté quand il colle à l'action.</p>
 <p><b>Les 26 compétences de base</b>, par caractéristique — <i>Combat</i> : Armes au contact, Armes à distance, Défense · <i>Physique</i> : Athlétisme, Acrobaties, Discrétion, Vigilance, Endurance · <i>Savoir</i> : Arcanes, Histoire &amp; Religion, Investigation, Médecine, Ingénierie &amp; Artéfacts · <i>Nature/Instinct</i> : Nature &amp; Survie, Intuition, Dressage &amp; Lien animal, Volonté · <i>Social</i> : Persuasion, Tromperie, Intimidation, Commandement &amp; Prestance, Étiquette &amp; Mondanités, Représentation · <i>Pratique</i> : Artisanat, Larcins, Pièges &amp; mécanismes.</p>
-<p>Au-delà, un vaste catalogue de <b>spécialités étroites</b> (jeu de hasard, régions, races, Célestes…) est dans la bibliothèque dédiée. Chacune monte en rang via l'XP.</p>
+<p>Au-delà, un vaste catalogue de <b>spécialités étroites</b> (jeu de hasard, régions, races, Célestes…) est dans la bibliothèque dédiée. Chacune monte en rang via les niveaux.</p>
 </div>
 
 <h2 id="combat">4 · Le combat</h2>
@@ -96,8 +98,9 @@
 <h3>Le tour</h3>
 <p><b>Initiative</b> 1d20 + DEX (ordre fixé pour la scène). Chaque tour : <b>1 action principale</b> + <b>1 mouvement</b> + <b>1 action mineure</b>.</p>
 <h3>Attaquer</h3>
-<p><b>1d20 + Caractéristique + Spécialité</b> vs la <b>Défense</b> de la cible (contact = FOR, distance = DEX, sort = INT + Affinité). Paliers de touche : arraché = dégâts min · pleine = normal · éclatante = +50 % · coup d'éclat / 20 nat = critique.</p>
+<p><b>1d20 + Caractéristique + Spécialité</b> vs la <b>Défense</b> de la cible (contact = FOR, distance = DEX, sort = INT + Affinité ; un sort ajoute aussi l'<b>Affinité</b> aux dégâts). Paliers de touche : arraché = dégâts min · pleine = normal · éclatante = +50 % · coup d'éclat / 20 nat = critique.</p>
 <h3>Dégâts par arme</h3>
+<p style="font-size:13px">Ajoute <b>+1 aux dégâts</b> aux niveaux 4, 7 et 10 (voir « Progression »).</p>
 <table>
 <tr><th>Arme</th><th class="c">Dégâts</th></tr>
 <tr><td>Mains nues / dague</td><td class="c">1d4 + carac</td></tr>
@@ -114,19 +117,21 @@
 
 <h2 id="magie">5 · La magie</h2>
 <div class="card">
-<p><b>Éther</b> = 3 + INT + CON. Récupère <b>50 % en 1 h</b>, <b>100 % la nuit</b>. Dépasser sa réserve = <b>Surcharge</b> (−1 à tous les jets/24 h par point ; 5 = coma 3 jours).</p>
+<p><b>Éther</b> = 3 + INT + CON + (niveau − 1). Récupère <b>50 % en 1 h</b>, <b>100 % la nuit</b>. Dépasser sa réserve = <b>Surcharge</b> (−1 à tous les jets/24 h par point ; 5 = coma 3 jours).</p>
 <h3>Magie de Sens (improvisée)</h3>
-<p>Le joueur décrit son effet, le MJ le range sur l'échelle. Jet : <b>1d20 + INT + Affinité</b>.</p>
+<p>Le joueur décrit son effet, le MJ le range sur l'échelle. Jet : <b>1d20 + INT + Affinité</b>. Les dégâts d'un sort ajoutent l'<b>Affinité</b> de l'élément (boule de feu = 2d6 + Affinité).</p>
 <table>
-<tr><th>Palier</th><th class="c">DD</th><th class="c">Éther</th><th class="c">Dégâts</th></tr>
-<tr><td>Mineur (étincelle, brise)</td><td class="c">10</td><td class="c">1</td><td class="c">1d4</td></tr>
-<tr><td>Standard (boule de feu, vague)</td><td class="c">15</td><td class="c">2</td><td class="c">2d6</td></tr>
-<tr><td>Puissant (mur, vortex)</td><td class="c">20</td><td class="c">4</td><td class="c">3d6</td></tr>
-<tr><td>Spectaculaire (tornade, geyser)</td><td class="c">25</td><td class="c">8</td><td class="c">4d8</td></tr>
+<tr><th>Palier</th><th class="c">DD</th><th class="c">Éther</th><th class="c">Dégâts</th><th class="c">Niveau mini</th></tr>
+<tr><td>Mineur (étincelle, brise)</td><td class="c">10</td><td class="c">1</td><td class="c">1d4</td><td class="c">1</td></tr>
+<tr><td>Standard (boule de feu, vague)</td><td class="c">15</td><td class="c">2</td><td class="c">2d6</td><td class="c">1</td></tr>
+<tr><td>Puissant (mur, vortex)</td><td class="c">20</td><td class="c">4</td><td class="c">3d6</td><td class="c">3</td></tr>
+<tr><td>Spectaculaire (tornade, geyser)</td><td class="c">25</td><td class="c">8</td><td class="c">4d8</td><td class="c">6</td></tr>
 </table>
+<p class="key">Le palier qui compte pour le niveau minimum est le <b>palier final</b>, après les modificateurs de zone ou de durée (un sort Standard en zone devient Puissant : niveau 3 minimum).</p>
+<p><b>Concentration :</b> un effet instantané ne demande rien. Un effet <b>maintenu</b> (mur, aura) coûte <b>1 Éther par tour</b> ; si tu subis des dégâts, jet de <b>Volonté DD 10 + dégâts</b> pour le garder.</p>
 <p><b>5 affinités :</b> Feu (offensif) · Eau (contrôle, soin léger) · Vent (mobilité) · Terre (défense, terrain) · Chaos (soins, mort, l'inattendu). <b>Soins (Chaos) :</b> Léger DD12 1d6 2É · Moyen 15 2d6 4É · Majeur 18 3d6 6É.</p>
-<p><b>Leviers d'Éther :</b> 1 Éther = +5 à un jet physique · 2 Éther = +5 dégâts.</p>
-<p><b>Magie Script</b> (symboles inscrits, coût élevé, sans concentration) et <b>Mots Primordiaux</b> (la magie la plus puissante et dangereuse) : voir les bibliothèques dédiées.</p>
+<p><b>Leviers d'Éther :</b> 2 Éther = +5 à un jet physique · 2 Éther = +5 dégâts. Un seul levier par jet (voir « Points d'Écho »).</p>
+<p><b>Magie Script</b> (symboles inscrits, sans concentration) : l'Éther se paie <b>une fois, à l'inscription</b> ; ensuite chaque charge est gratuite. Le Script spontané coûte nombre de symboles + 1 Éther. C'est la magie de préparation, le Sens est celle de l'instant. <b>Mots Primordiaux</b> (la magie la plus puissante et dangereuse) : jet = <b>1d20 + INT + Affinité Chaos + Arcanes</b>. Détails dans les bibliothèques dédiées.</p>
 </div>
 
 <h2 id="echo">6 · Points d'Écho</h2>
@@ -136,27 +141,40 @@
 <li><b>Dépenser 1 Écho :</b> +5 à un jet · réactiver une spécialité déjà utilisée · rester debout à 1 PV (Second souffle) · peser sur la fiction.</li>
 <li><b>Regagner de l'Écho :</b> tenir une <b>Promesse</b> dans une scène clé ; jouer une <b>Contrepartie</b> quand le MJ l'invoque (le <i>compel</i>).</li>
 </ul>
-<p>Rappel des leviers de jet (ne se cumulent pas tous) : Spécialité (+1/+2/+3) · Pousser (+5, conséquence aggravée) · Éther (+5) · Écho (+5). <b>Spécialité et Pousser ne se cumulent pas.</b></p>
+<p>Rappel des leviers de jet : Pousser (+5, conséquence aggravée) · Éther (+5, 2 Éther) · Écho (+5). <b>Un seul levier par jet.</b> La Spécialité (+1/+2/+3) s'ajoute à part, sauf avec Pousser : <b>Spécialité et Pousser ne se cumulent pas.</b></p>
 </div>
 
-<h2 id="xp">7 · Progression (XP)</h2>
+<h2 id="xp">7 · Progression (niveaux)</h2>
 <div class="card">
-<p>Gains : <b>2–4 XP / session</b> + objectifs d'histoire + expéditions hors-session.</p>
+<p>Le groupe monte de niveau <b>ensemble</b>, à des <b>jalons</b> fixés par le MJ (fin d'arc ou de scénario, environ toutes les 3 sessions). Niveaux de <b>1 à 10</b>. Plus d'XP à compter.</p>
+<h3>À chaque niveau gagné</h3>
+<ul>
+<li><b>Automatique :</b> +2 PV et +1 Éther. Aux <b>niveaux 4, 7 et 10</b> : <b>+1 aux dégâts</b> de toutes tes attaques d'arme.</li>
+<li><b>1 point de progrès</b> à dépenser : <b>+1 rang de spécialité</b> (une nouvelle spécialité = rang I) · <b>+1 affinité</b> · <b>+1 caractéristique pour 2 points</b> (soit une caractéristique tous les 2 niveaux au plus).</li>
+</ul>
+<p><b>Plafonds :</b> caractéristique +5 · spécialité rang III (+3) · affinité +5. Le plafond d'Écho reste 5. Les Mots Primordiaux et les symboles Script se gagnent en jeu, pas avec les points de progrès.</p>
 <table>
-<tr><th>Achat</th><th class="c">Coût</th></tr>
-<tr><td>Nouvelle spécialité rang I (+1)</td><td class="c">3 XP</td></tr>
-<tr><td>Monter I→II (+2) · II→III (+3)</td><td class="c">5 · 8 XP</td></tr>
-<tr><td>Affinité +1</td><td class="c">4 XP</td></tr>
-<tr><td><b>Caractéristique +1</b></td><td class="c">valeur visée × 5</td></tr>
-<tr><td>Cap d'Écho +1</td><td class="c">8 XP</td></tr>
+<tr><th>Niveau</th><th class="c">Points de progrès cumulés</th><th class="c">PV en plus</th><th class="c">Éther en plus</th><th>Débloque</th></tr>
+<tr><td class="c">1</td><td class="c">0</td><td class="c">+0</td><td class="c">+0</td><td>Mineur, Standard</td></tr>
+<tr><td class="c">2</td><td class="c">1</td><td class="c">+2</td><td class="c">+1</td><td></td></tr>
+<tr><td class="c">3</td><td class="c">2</td><td class="c">+4</td><td class="c">+2</td><td>Puissant</td></tr>
+<tr><td class="c">4</td><td class="c">3</td><td class="c">+6</td><td class="c">+3</td><td>+1 dégât d'arme</td></tr>
+<tr><td class="c">5</td><td class="c">4</td><td class="c">+8</td><td class="c">+4</td><td></td></tr>
+<tr><td class="c">6</td><td class="c">5</td><td class="c">+10</td><td class="c">+5</td><td>Spectaculaire</td></tr>
+<tr><td class="c">7</td><td class="c">6</td><td class="c">+12</td><td class="c">+6</td><td>+1 dégât d'arme</td></tr>
+<tr><td class="c">8</td><td class="c">7</td><td class="c">+14</td><td class="c">+7</td><td></td></tr>
+<tr><td class="c">9</td><td class="c">8</td><td class="c">+16</td><td class="c">+8</td><td></td></tr>
+<tr><td class="c">10</td><td class="c">9</td><td class="c">+18</td><td class="c">+9</td><td>+1 dégât d'arme</td></tr>
 </table>
-<p class="key">Les caractéristiques sont chères et lentes (elles définissent le perso) ; les spécialités rapides et fréquentes.</p>
+<h3>Pour le MJ : garder la difficulté</h3>
+<p>L'échelle de DD (5 à 30) ne change pas. <b>Les adversaires suivent le niveau du groupe</b> : <b>Défense = 12 + niveau ÷ 3</b> (arrondi à l'inférieur : 12 au niveau 1, 15 au niveau 10), PV et dégâts qui montent de façon linéaire, et un <b>DD de référence = 11 + le bonus moyen du groupe</b>.</p>
 </div>
 
 <h2 id="corruption">8 · La corruption</h2>
 <div class="card">
 <p>S'exposer au <b>Script des Anciens</b> laisse des <b>Marques de Corruption</b> (jauge de 6). Elle <b>tente</b> autant qu'elle punit : elle offre du pouvoir (drainer l'Éther, entendre des vérités) au prix d'une glissade. Se purifier est rare (rituel Céleste, Nœud purifié). Détails complets dans la bibliothèque de la Corruption.</p>
+<p>Les DD de Volonté de la corruption <b>montent de +1 tous les 2 niveaux</b> (13/15/18 au niveau 1, jusqu'à 17/19/22 aux niveaux 9-10).</p>
 </div>
 
-<p class="foot">Armonia — Livret de règles v1.0 · Système Bilal · 2026. Astuce : <b>Ctrl+P</b> pour exporter en PDF.</p>
+<p class="foot">Armonia — Livret de règles v1.1 · Système Bilal · 2026. Astuce : <b>Ctrl+P</b> pour exporter en PDF.</p>
 </div></body></html>
