@@ -16,7 +16,7 @@ Système de jeu de rôle médiéval-fantastique original, conçu pour l'univers 
 
 ## 🌟 L'univers en bref
 
-Armonia est un monde médiéval-fantastique fragmenté en plusieurs continents, marqué par **la Rupture** il y a 1000 ans — l'événement cataclysmique qui a fait disparaître la magie et les races anciennes. Il y a 40 ans, la magie est revenue. Les races endormies se sont réveillées. Et maintenant, une menace gronde…
+Armonia est un monde médiéval-fantastique fragmenté en plusieurs continents, marqué par **la Rupture** il y a environ 1020 ans — l'événement cataclysmique qui a fait disparaître la magie et les races anciennes. Il y a 20 ans, la magie est revenue. Les races endormies se sont réveillées. Et maintenant, une menace gronde…
 
 **Continents principaux** :
 - 🏔️ **No'Ord** — terres glacées, Géants du Givre, magie runique

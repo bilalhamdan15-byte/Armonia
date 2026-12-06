@@ -4,7 +4,7 @@ tags: [armonia, pnj, mj, secret]
 
 # 🔒 Merthas & Alm
 
-**Merthas** dirige officiellement la [[Guilde des Aventuriers]] depuis [[Villa Virtue]]. Mais son corps est la **prison de l'âme d'[[Le Sceau d'Alm-Merthas|Alm]]** (oncle de [[Shura]]), scellée par [[Jack Argenti]] et [[Aqua]].
+**Merthas** dirige officiellement la [[Guilde des Aventuriers]] depuis [[Villa Virtue]]. Mais son corps est la **prison d'[[Le Sceau d'Alm-Merthas|Alm]]**, être cosmique (Merthas est le fils de Silver et l'oncle de [[Jack Argenti]]), scellée par [[Jack Argenti]] et [[Aqua]].
 
 **Deux êtres, un corps :**
 - **Alm (l'âme prisonnière)** — allié captif. Il voit, ressent, sait tout ce qui transite par la Guilde ; c'est la source du réseau des Veilleurs. Peut communiquer par rêves.
