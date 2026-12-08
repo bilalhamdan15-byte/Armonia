@@ -7,7 +7,7 @@
  *{box-sizing:border-box} body{font-family:Georgia,serif;background:var(--bg);color:var(--text);margin:0;padding:22px;line-height:1.55}
  .wrap{max-width:1000px;margin:0 auto}
  a.back{color:var(--muted);text-decoration:none;font-size:14px} a.back:hover{color:var(--primary)} a{color:var(--accent)}
- header.hero{background:linear-gradient(135deg,#232338,#2a2a3e);border:2px solid var(--primary);border-radius:12px;padding:22px 28px;margin:12px 0 16px;position:relative;overflow:hidden}
+ header.hero{background:linear-gradient(135deg,color-mix(in srgb, #232338 14%, var(--paper)),color-mix(in srgb, #2a2a3e 14%, var(--paper)));border:2px solid var(--primary);border-radius:12px;padding:22px 28px;margin:12px 0 16px;position:relative;overflow:hidden}
  header.hero::after{content:"✨";position:absolute;right:22px;top:14px;font-size:56px;opacity:.14}
  h1{font-size:27px;color:var(--primary);margin:0 0 4px} .sub{color:var(--muted);font-style:italic;margin:0}
  h2{font-size:20px;padding-bottom:5px;border-bottom:1px solid var(--border);margin:26px 0 8px}
@@ -17,7 +17,7 @@
  table{width:100%;border-collapse:collapse;font-size:13.5px} th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--border);vertical-align:top}
  th{color:var(--primary);font-size:10px;text-transform:uppercase} td.c{text-align:center;white-space:nowrap}
  .t{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)} .dmg{color:var(--danger);font-weight:bold} .cost{color:var(--info)}
- .rule{background:#20281f;border:1px solid var(--success);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:14px}
+ .rule{background:color-mix(in srgb, #20281f 14%, var(--paper));border:1px solid var(--success);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:14px}
  .foot{text-align:center;color:var(--muted);font-size:11px;margin:24px 0 4px}
 </style>
 <link rel="stylesheet" href="theme.css"><script>document.documentElement.dataset.theme=(function(){try{return localStorage.getItem("armonia_theme")}catch(e){return null}})()||"dark";</script><script src="theme.js" defer></script></head>
@@ -25,7 +25,7 @@
 <a class="back" href="index.html">← Retour au sommaire</a>
 <header class="hero"><h1>Grimoire — Sorts prêts à l'emploi</h1><p class="sub">Magie de Sens, par élément et par palier — à lancer directement</p></header>
 
-<div style="background:#2a1f2e;border-left:4px solid #b088c8;border-radius:0 8px 8px 0;padding:10px 14px;margin:0 0 14px;font-size:14px">🪄 Ces sorts sont des <b>exemples calibrés</b>, pas une liste fermée : tes joueurs peuvent <b>inventer les leurs</b> et tu poses la difficulté d'après ces repères. Voir <a href="magie_libre.html" style="color:#d97c47">Magie libre — Improviser un sort</a>.</div>
+<div style="background:color-mix(in srgb, #2a1f2e 14%, var(--paper));border-left:4px solid #b088c8;border-radius:0 8px 8px 0;padding:10px 14px;margin:0 0 14px;font-size:14px">🪄 Ces sorts sont des <b>exemples calibrés</b>, pas une liste fermée : tes joueurs peuvent <b>inventer les leurs</b> et tu poses la difficulté d'après ces repères. Voir <a href="magie_libre.html" style="color:#d97c47">Magie libre — Improviser un sort</a>.</div>
 
 <div class="rule">
 🎲 <b>Lancer un sort :</b> <b>1d20 + INT + Affinité</b> vs Défense (attaque) ou DD (utilitaire). <b>Paliers :</b> Mineur (DD 10 · 1 Éther · ~1d4) · Standard (DD 15 · 2 É · ~2d6) · Puissant (DD 20 · 4 É · ~3d6 · <b>niveau 3 mini</b>) · Spectaculaire (DD 25 · 8 É · ~4d8 · <b>niveau 6 mini</b>). <b>Chaque sort ajoute l'Affinité de son élément aux dégâts</b> (ex. Boule de feu = 2d6 + Affinité Feu). Un effet maintenu coûte 1 Éther par tour (Volonté DD 10 + dégâts si tu es touché). Le 1 nat rate (Surcharge possible), le 20 nat est un coup d'éclat. <b>Fabriquer les tiens :</b> voir la <a href="bibliotheque_magie.html">bibliothèque de Magie</a> (Sens, Script, Mots).

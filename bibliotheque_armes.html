@@ -124,10 +124,10 @@ header.title-bar .subtitle {
   font-size: 11px;
   font-weight: bold;
 }
-.stat-tag.dmg { background: #fde; border-color: #c47; color: #614; }
-.stat-tag.def { background: #def; border-color: #69b; color: #146; }
-.stat-tag.range { background: #efe; border-color: #6b6; color: #161; }
-.stat-tag.special { background: #ffe; border-color: #cb6; color: #642; }
+.stat-tag.dmg { background: color-mix(in srgb, #fde 14%, var(--paper)); border-color: #c47; color: #614; }
+.stat-tag.def { background: color-mix(in srgb, #def 14%, var(--paper)); border-color: #69b; color: #146; }
+.stat-tag.range { background: color-mix(in srgb, #efe 14%, var(--paper)); border-color: #6b6; color: #161; }
+.stat-tag.special { background: color-mix(in srgb, #ffe 14%, var(--paper)); border-color: #cb6; color: #642; }
 .item-card .special {
   font-size: 12px;
   color: var(--muted);
@@ -175,9 +175,9 @@ header.title-bar .subtitle {
 }
 .tier-table tr.rustique td { background: var(--paper); }
 .tier-table tr.standard td { background: var(--paper); }
-.tier-table tr.fin td { background: #e8f0f8; }
+.tier-table tr.fin td { background: color-mix(in srgb, #e8f0f8 14%, var(--paper)); }
 .tier-table tr.maitre td { background: var(--paper); }
-.tier-table tr.legendaire td { background: linear-gradient(90deg, #f4e8ec 0%, #fff4d0 50%, #e8f4f0 100%); font-weight: bold; }
+.tier-table tr.legendaire td { background: linear-gradient(90deg, color-mix(in srgb, #f4e8ec 14%, var(--paper)) 0%, color-mix(in srgb, #fff4d0 14%, var(--paper)) 50%, color-mix(in srgb, #e8f4f0 14%, var(--paper)) 100%); font-weight: bold; }
 </style>
 <link rel="stylesheet" href="theme.css"><script>document.documentElement.dataset.theme=(function(){try{return localStorage.getItem("armonia_theme")}catch(e){return null}})()||"dark";</script><script src="theme.js" defer></script></head>
 <body>

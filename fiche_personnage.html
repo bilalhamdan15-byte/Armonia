@@ -68,7 +68,7 @@ button {
   transition: all 0.2s;
 }
 button:hover {
-  background: #1d4360;
+  background: color-mix(in srgb, #1d4360 14%, var(--paper));
   transform: translateY(-1px);
 }
 button.secondary {
@@ -147,7 +147,7 @@ textarea {
 
 /* Caracs blocs */
 .carac-block {
-  background: linear-gradient(135deg, #fff8e8 0%, #f5ebd6 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fff8e8 14%, var(--paper)) 0%, color-mix(in srgb, #f5ebd6 14%, var(--paper)) 100%);
   border: 2px solid var(--accent);
   border-radius: 8px;
   padding: 12px 8px;
@@ -360,7 +360,7 @@ button.add-btn {
   transition: all 0.2s;
 }
 .echo-orb.filled {
-  background: radial-gradient(circle, #ffd700 0%, #a87830 100%);
+  background: radial-gradient(circle, color-mix(in srgb, #ffd700 14%, var(--paper)) 0%, #a87830 100%);
   box-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
 }
 .echo-orb:hover {
@@ -440,7 +440,7 @@ button.add-btn {
 .sym-checkbox:hover { border-color: var(--primary); background: var(--paper); }
 .sym-checkbox input { width: auto; margin: 0; }
 .sym-checkbox.checked {
-  background: #d5e8f0;
+  background: color-mix(in srgb, #d5e8f0 14%, var(--paper));
   border-color: var(--primary);
   font-weight: bold;
 }
@@ -481,19 +481,19 @@ button.add-btn {
   font-size: 12px;
 }
 .points-counter.ok {
-  background: #d4f4dc;
+  background: color-mix(in srgb, #d4f4dc 14%, var(--paper));
   border-color: var(--success);
 }
 .points-counter.ok .counter-value { color: var(--success); }
 .points-counter.ok .counter-status { color: var(--success); }
 .points-counter.warn {
-  background: #fff4d4;
+  background: color-mix(in srgb, #fff4d4 14%, var(--paper));
   border-color: #c8830e;
 }
 .points-counter.warn .counter-value { color: #c8830e; }
 .points-counter.warn .counter-status { color: #c8830e; }
 .points-counter.over {
-  background: #f7d4d4;
+  background: color-mix(in srgb, #f7d4d4 14%, var(--paper));
   border-color: var(--danger);
 }
 .points-counter.over .counter-value { color: var(--danger); }
@@ -781,7 +781,7 @@ button.add-btn {
     <div class="field"><label>XP dépensé</label><input type="number" data-key="xp_depense" value="0" min="0" oninput="recomputeXP()"></div>
     <div class="field"><label>XP disponible</label><div class="stat-value" id="xp_dispo" style="font-size:22px;color:var(--accent)">0</div></div>
   </div>
-  <div id="exp_xp_row" style="display:none;margin-top:8px;background:#1f2a1f;border:1px solid #3a5a3a;border-radius:8px;padding:8px 12px;font-size:14px">
+  <div id="exp_xp_row" style="display:none;margin-top:8px;background:color-mix(in srgb, #1f2a1f 14%, var(--paper));border:1px solid #3a5a3a;border-radius:8px;padding:8px 12px;font-size:14px">
     🗺️ <b>XP d'expéditions (carte) :</b> <span id="exp_xp_val" style="color:var(--success);font-weight:bold">0</span>
     <button type="button" class="add-btn" style="margin-left:8px" onclick="claimExpXP()">＋ Ajouter au XP gagné</button>
   </div>

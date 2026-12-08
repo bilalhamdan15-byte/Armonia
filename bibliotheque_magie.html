@@ -34,7 +34,7 @@ header.title-bar {
   text-align: center;
   margin-bottom: 24px;
   padding: 24px;
-  background: linear-gradient(135deg, #fffaf0 0%, #f0e0d0 50%, #fffaf0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f0e0d0 14%, var(--paper)) 50%, color-mix(in srgb, #fffaf0 14%, var(--paper)) 100%);
   border: 3px double var(--accent);
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -84,7 +84,7 @@ header.title-bar .quote {
 
 /* ÉTHER */
 .ether-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #e8e0f0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #e8e0f0 14%, var(--paper)) 100%);
   border: 2px solid var(--chaos);
   border-radius: 10px;
   padding: 18px 22px;
@@ -264,15 +264,15 @@ header.title-bar .quote {
   font-weight: bold;
   text-transform: uppercase;
 }
-.mots-table .niveau.mineur { background: #d5e8d8; color: #2a7a3c; }
-.mots-table .niveau.majeur { background: #f3e3a8; color: #8a6a20; }
-.mots-table .niveau.supreme { background: #f0d0c8; color: var(--feu); }
+.mots-table .niveau.mineur { background: color-mix(in srgb, #d5e8d8 14%, var(--paper)); color: #2a7a3c; }
+.mots-table .niveau.majeur { background: color-mix(in srgb, #f3e3a8 14%, var(--paper)); color: #8a6a20; }
+.mots-table .niveau.supreme { background: color-mix(in srgb, #f0d0c8 14%, var(--paper)); color: var(--feu); }
 .mots-table tbody tr:hover { background: rgba(122, 74, 138, 0.05); }
 .mots-table tbody tr:last-child td { border-bottom: none; }
 
 /* DANGERS */
 .dangers-box {
-  background: linear-gradient(135deg, #fff5f5 0%, #fde0e0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fff5f5 14%, var(--paper)) 0%, color-mix(in srgb, #fde0e0 14%, var(--paper)) 100%);
   border: 2px solid var(--danger);
   border-radius: 10px;
   padding: 18px 22px;

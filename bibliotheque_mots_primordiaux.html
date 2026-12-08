@@ -35,7 +35,7 @@ body {
 header.title-bar {
   text-align: center;
   padding: 24px;
-  background: linear-gradient(135deg, #fffaf0 0%, #e8e0f0 50%, #fffaf0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #e8e0f0 14%, var(--paper)) 50%, color-mix(in srgb, #fffaf0 14%, var(--paper)) 100%);
   border: 3px double var(--rituel);
   border-radius: 8px;
   margin-bottom: 18px;
@@ -134,7 +134,7 @@ header.title-bar .quote {
 .mots-table tbody tr:last-child td { border-bottom: none; }
 
 .acquisition-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #f0e6cf 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f0e6cf 14%, var(--paper)) 100%);
   border: 2px solid var(--accent);
   border-radius: 10px;
   padding: 18px 22px;
@@ -355,7 +355,7 @@ footer {
   </ul>
 </div>
 
-<div class="acquisition-box" style="border-color: var(--danger); background: linear-gradient(135deg, #fff5f5 0%, #fde0e0 100%);">
+<div class="acquisition-box" style="border-color: var(--danger); background: linear-gradient(135deg, color-mix(in srgb, #fff5f5 14%, var(--paper)) 0%, color-mix(in srgb, #fde0e0 14%, var(--paper)) 100%);">
   <h2 style="color: var(--danger);">⚠️ Dangers de la prononciation</h2>
   <p>Toujours en vigueur :</p>
   <ul>

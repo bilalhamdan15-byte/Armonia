@@ -6,15 +6,15 @@
  *{box-sizing:border-box} body{font-family:Georgia,serif;background:var(--bg);color:var(--text);margin:0;padding:22px;line-height:1.55}
  .wrap{max-width:1000px;margin:0 auto}
  a.back{color:var(--muted);text-decoration:none;font-size:14px} a.back:hover{color:var(--primary)} a{color:var(--accent)}
- header.hero{background:linear-gradient(135deg,#232338,#2a2a3e);border:2px solid var(--primary);border-radius:12px;padding:22px 28px;margin:12px 0 16px;position:relative;overflow:hidden}
+ header.hero{background:linear-gradient(135deg,color-mix(in srgb, #232338 14%, var(--paper)),color-mix(in srgb, #2a2a3e 14%, var(--paper)));border:2px solid var(--primary);border-radius:12px;padding:22px 28px;margin:12px 0 16px;position:relative;overflow:hidden}
  header.hero::after{content:"⚖️";position:absolute;right:22px;top:14px;font-size:56px;opacity:.14}
  h1{font-size:27px;color:var(--primary);margin:0 0 4px} .sub{color:var(--muted);font-style:italic;margin:0}
  h2{color:var(--accent);font-size:19px;border-bottom:1px solid var(--border);padding-bottom:5px;margin:26px 0 10px}
  .card{background:var(--paper);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:12px 0}
  table{width:100%;border-collapse:collapse;font-size:14px} th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--border)} th{color:var(--primary);font-size:11px;text-transform:uppercase} td.c{text-align:center;white-space:nowrap;font-weight:bold}
  .n3{color:var(--danger)} .n2{color:#d9744a} .n1{color:#c9a85a} .z{color:var(--muted)} .p1{color:#8ac07a} .p2{color:var(--success)} .p3{color:#6affc7}
- .box{background:#20281f;border-left:4px solid var(--success);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;font-size:14px}
- .warn{background:#2a1f2e;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;font-size:14px}
+ .box{background:color-mix(in srgb, #20281f 14%, var(--paper));border-left:4px solid var(--success);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;font-size:14px}
+ .warn{background:color-mix(in srgb, #2a1f2e 14%, var(--paper));border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;font-size:14px}
  .foot{text-align:center;color:var(--muted);font-size:11px;margin:24px 0 4px}
 </style>
 <link rel="stylesheet" href="theme.css"><script>document.documentElement.dataset.theme=(function(){try{return localStorage.getItem("armonia_theme")}catch(e){return null}})()||"dark";</script><script src="theme.js" defer></script></head>

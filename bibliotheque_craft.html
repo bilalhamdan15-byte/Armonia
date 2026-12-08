@@ -136,11 +136,11 @@ table td {
   border-bottom: 1px solid var(--border);
   font-size: 14px;
 }
-tr.tier-rustique td { background: #e8dcc4; }
+tr.tier-rustique td { background: color-mix(in srgb, #e8dcc4 14%, var(--paper)); }
 tr.tier-standard td { background: var(--paper); }
-tr.tier-fin td { background: #d4e4ec; }
-tr.tier-maitre td { background: #ecd4dc; }
-tr.tier-legendaire td { background: linear-gradient(90deg, #fff4d0 0%, #f4e8ec 50%, #d4e4f0 100%); font-weight: bold; }
+tr.tier-fin td { background: color-mix(in srgb, #d4e4ec 14%, var(--paper)); }
+tr.tier-maitre td { background: color-mix(in srgb, #ecd4dc 14%, var(--paper)); }
+tr.tier-legendaire td { background: linear-gradient(90deg, color-mix(in srgb, #fff4d0 14%, var(--paper)) 0%, color-mix(in srgb, #f4e8ec 14%, var(--paper)) 50%, color-mix(in srgb, #d4e4f0 14%, var(--paper)) 100%); font-weight: bold; }
 
 .filters {
   display: flex;

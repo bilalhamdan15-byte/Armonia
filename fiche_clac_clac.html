@@ -14,22 +14,22 @@
   body{font-family:'Georgia',serif;background:var(--bg);color:var(--text);margin:0;padding:24px;line-height:1.55}
   .wrap{max-width:920px;margin:0 auto}
   a.back{color:var(--muted);text-decoration:none;font-size:14px} a.back:hover{color:var(--primary)}
-  header.hero{background:linear-gradient(135deg,#20222f,#2a2a3e);border:2px solid var(--flame);border-radius:12px;padding:26px 30px;margin:14px 0 24px;position:relative;overflow:hidden}
+  header.hero{background:linear-gradient(135deg,color-mix(in srgb, #20222f 14%, var(--paper)),color-mix(in srgb, #2a2a3e 14%, var(--paper)));border:2px solid var(--flame);border-radius:12px;padding:26px 30px;margin:14px 0 24px;position:relative;overflow:hidden}
   header.hero::after{content:"💀";position:absolute;right:22px;top:14px;font-size:64px;opacity:.12}
   h1{font-size:30px;color:var(--flame);margin:0 0 4px}
   .sub{color:var(--muted);font-style:italic;font-size:16px;margin:0}
   .tags{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
-  .tag{background:#1f1f34;border:1px solid var(--border);border-radius:20px;padding:4px 12px;font-size:12px;color:var(--muted)}
+  .tag{background:color-mix(in srgb, #1f1f34 14%, var(--paper));border:1px solid var(--border);border-radius:20px;padding:4px 12px;font-size:12px;color:var(--muted)}
   h2{color:var(--accent);font-size:20px;border-bottom:1px solid var(--border);padding-bottom:6px;margin-top:34px}
   .card{background:var(--paper);border:1px solid var(--border);border-radius:10px;padding:18px 20px;margin:14px 0}
   .grid{display:grid;gap:12px}
   .g6{grid-template-columns:repeat(6,1fr)}
-  .stat{background:#1f1f34;border:1px solid var(--border);border-radius:8px;padding:12px 8px;text-align:center}
+  .stat{background:color-mix(in srgb, #1f1f34 14%, var(--paper));border:1px solid var(--border);border-radius:8px;padding:12px 8px;text-align:center}
   .stat .lbl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
   .stat .val{font-size:26px;color:var(--flame);font-weight:bold;margin-top:3px}
   .stat .note{font-size:10px;color:var(--muted);margin-top:2px}
   .derived{display:flex;flex-wrap:wrap;gap:10px}
-  .pill{background:#1f1f34;border:1px solid var(--border);border-radius:8px;padding:10px 16px;flex:1;min-width:120px;text-align:center}
+  .pill{background:color-mix(in srgb, #1f1f34 14%, var(--paper));border:1px solid var(--border);border-radius:8px;padding:10px 16px;flex:1;min-width:120px;text-align:center}
   .pill .lbl{font-size:11px;color:var(--muted);text-transform:uppercase}
   .pill .val{font-size:22px;color:var(--text);font-weight:bold}
   .pill.hp .val{color:var(--danger)} .pill.eth .val{color:var(--info)} .pill.def .val{color:var(--success)}
@@ -40,15 +40,15 @@
   .d{color:var(--danger);text-align:center;white-space:nowrap}
   .bonus{color:var(--flame);font-weight:bold} .neg{color:var(--danger)}
   .aff{display:flex;align-items:center;gap:8px}
-  .bar{flex:1;height:8px;background:#1f1f34;border-radius:4px;overflow:hidden}
+  .bar{flex:1;height:8px;background:color-mix(in srgb, #1f1f34 14%, var(--paper));border-radius:4px;overflow:hidden}
   .bar span{display:block;height:100%;background:var(--flame)}
-  .atout{border-left:3px solid var(--accent);padding:8px 14px;margin:10px 0;background:#1f1f34;border-radius:0 8px 8px 0}
+  .atout{border-left:3px solid var(--accent);padding:8px 14px;margin:10px 0;background:color-mix(in srgb, #1f1f34 14%, var(--paper));border-radius:0 8px 8px 0}
   .atout b{color:var(--flame)}
   .lvl{font-size:11px;background:var(--accent);color:#1a1a2e;border-radius:10px;padding:1px 8px;font-weight:bold;margin-left:6px}
   .echo{display:flex;gap:6px;margin-top:6px}
   .orb{width:18px;height:18px;border-radius:50%;border:2px solid var(--primary)}
   .orb.full{background:var(--primary)}
-  .flamebox{background:#12222a;border:1px solid var(--flame);border-left:4px solid var(--flame);border-radius:8px;padding:14px 18px;margin:14px 0}
+  .flamebox{background:color-mix(in srgb, #12222a 14%, var(--paper));border:1px solid var(--flame);border-left:4px solid var(--flame);border-radius:8px;padding:14px 18px;margin:14px 0}
   .flamebox b{color:var(--flame)}
   .ulti td:first-child{color:var(--primary);font-weight:bold;text-align:center;width:70px}
   .ulti tr:last-child td{color:var(--flame)}

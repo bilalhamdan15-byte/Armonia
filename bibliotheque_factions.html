@@ -33,7 +33,7 @@ header.title-bar {
   text-align: center;
   margin-bottom: 24px;
   padding: 24px;
-  background: linear-gradient(135deg, #fffaf0 0%, #e8e0d0 50%, #fffaf0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #e8e0d0 14%, var(--paper)) 50%, color-mix(in srgb, #fffaf0 14%, var(--paper)) 100%);
   border: 3px double var(--protect);
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -76,7 +76,7 @@ header.title-bar .quote {
 }
 
 .protect-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #f0e0d0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f0e0d0 14%, var(--paper)) 100%);
   border: 2px solid var(--protect);
   border-radius: 10px;
   padding: 18px 22px;
@@ -139,7 +139,7 @@ header.title-bar .quote {
 }
 
 .secret-box {
-  background: linear-gradient(135deg, #fff5f5 0%, #fde0e0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fff5f5 14%, var(--paper)) 0%, color-mix(in srgb, #fde0e0 14%, var(--paper)) 100%);
   border: 2px solid var(--danger);
   border-radius: 10px;
   padding: 18px 22px;

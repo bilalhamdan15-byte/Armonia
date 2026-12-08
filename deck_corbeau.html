@@ -7,7 +7,7 @@
  *{box-sizing:border-box} body{font-family:Georgia,serif;background:var(--bg);color:var(--text);margin:0;padding:22px;line-height:1.5}
  .wrap{max-width:1040px;margin:0 auto}
  a.back{color:var(--muted);text-decoration:none;font-size:14px} a.back:hover{color:var(--primary)}
- header.hero{background:linear-gradient(135deg,#20281f,#26262e);border:2px solid var(--accent);border-radius:12px;padding:22px 28px;margin:12px 0 16px;position:relative;overflow:hidden}
+ header.hero{background:linear-gradient(135deg,color-mix(in srgb, #20281f 14%, var(--paper)),color-mix(in srgb, #26262e 14%, var(--paper)));border:2px solid var(--accent);border-radius:12px;padding:22px 28px;margin:12px 0 16px;position:relative;overflow:hidden}
  header.hero::after{content:"🎴";position:absolute;right:22px;top:14px;font-size:56px;opacity:.14}
  h1{font-size:27px;color:var(--accent);margin:0 0 4px} .sub{color:var(--muted);font-style:italic;margin:0}
  h2{color:var(--primary);font-size:20px;border-bottom:1px solid var(--border);padding-bottom:5px;margin:26px 0 8px}
@@ -19,7 +19,7 @@
  ul{list-style:none;padding-left:0;margin:4px 0} li{margin:5px 0;padding-left:14px;border-left:3px solid var(--border);font-size:14px}
  li.mal{border-left-color:var(--malchance)} li.com{border-left-color:var(--commune)} li.rare{border-left-color:var(--rare)} li.sup{border-left-color:var(--super)}
  li b{color:var(--text)} .cost{color:var(--accent);font-size:12px} .dmg{color:var(--malchance);font-weight:bold}
- .box{background:#20281f;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;font-size:14px}
+ .box{background:color-mix(in srgb, #20281f 14%, var(--paper));border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 14px;margin:12px 0;font-size:14px}
  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 24px} @media(max-width:760px){.cols{grid-template-columns:1fr}}
  .foot{text-align:center;color:var(--muted);font-size:11px;margin:24px 0 4px}
 </style>

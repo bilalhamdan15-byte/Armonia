@@ -33,7 +33,7 @@ header.title-bar {
   text-align: center;
   margin-bottom: 20px;
   padding: 22px;
-  background: linear-gradient(135deg, #fffaf0 0%, #f5ebd6 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f5ebd6 14%, var(--paper)) 100%);
   border: 3px double var(--accent);
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -130,12 +130,12 @@ header.title-bar .quote {
   font-weight: bold;
   white-space: nowrap;
 }
-.status-visible { background: #d4f4d4; color: #2a6a2a; }
-.status-cache { background: #e4d4e4; color: #6a3a6a; }
-.status-dormant { background: #d4d4e4; color: #3a3a8a; }
-.status-eveille { background: #f4d4a4; color: #8a4a1a; }
-.status-corrompu { background: #f4d4d4; color: #8a2a2a; }
-.status-perdu { background: #d4d4d4; color: #555; }
+.status-visible { background: color-mix(in srgb, #d4f4d4 14%, var(--paper)); color: #2a6a2a; }
+.status-cache { background: color-mix(in srgb, #e4d4e4 14%, var(--paper)); color: #6a3a6a; }
+.status-dormant { background: color-mix(in srgb, #d4d4e4 14%, var(--paper)); color: #3a3a8a; }
+.status-eveille { background: color-mix(in srgb, #f4d4a4 14%, var(--paper)); color: #8a4a1a; }
+.status-corrompu { background: color-mix(in srgb, #f4d4d4 14%, var(--paper)); color: #8a2a2a; }
+.status-perdu { background: color-mix(in srgb, #d4d4d4 14%, var(--paper)); color: #555; }
 .element-tags {
   display: flex;
   flex-wrap: wrap;
@@ -212,7 +212,7 @@ header.title-bar .quote {
 
 <div class="intro-box">
   <p><strong>Qu'est-ce qu'un Nœud du Monde ?</strong> Un point géographique où la magie est concentrée à un niveau exceptionnel. Chaque Nœud influence son environnement immédiat — climat, faune, mutations magiques, comportements. Les Nœuds sont le squelette mystique d'Armonia.</p>
-  <p><strong>État après la Rupture :</strong> Plusieurs Nœuds sont devenus dormants ou cachés. Le retour de la magie il y a 20 ans a réveillé certains d'entre eux. Trois sont aujourd'hui visiblement actifs. Les neuf autres sont à découvrir, ou délibérément cachés.</p>
+  <p><strong>État après la Rupture :</strong> Plusieurs Nœuds sont devenus dormants ou cachés. Le retour de la magie il y a 33 ans a réveillé certains d'entre eux. Trois sont aujourd'hui visiblement actifs. Les neuf autres sont à découvrir, ou délibérément cachés.</p>
   <p>⚠️ <strong>Les Nœuds sont la clé des grandes campagnes.</strong> Réveiller ou corrompre un Nœud peut changer le destin d'un continent.</p>
 </div>
 

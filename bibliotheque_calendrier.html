@@ -35,7 +35,7 @@ header.title-bar {
   text-align: center;
   margin-bottom: 24px;
   padding: 24px;
-  background: linear-gradient(135deg, #fffaf0 0%, #e8e0d0 50%, #fffaf0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #e8e0d0 14%, var(--paper)) 50%, color-mix(in srgb, #fffaf0 14%, var(--paper)) 100%);
   border: 3px double var(--primary);
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -85,7 +85,7 @@ header.title-bar .quote {
 
 /* STRUCTURE GLOBALE */
 .structure-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #f0e6cf 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f0e6cf 14%, var(--paper)) 100%);
   border: 2px solid var(--accent);
   border-radius: 10px;
   padding: 18px 22px;
@@ -200,14 +200,14 @@ header.title-bar .quote {
   font-weight: bold;
   text-transform: uppercase;
 }
-.saison-tag.printemps { background: #d8e8c8; color: var(--printemps); }
-.saison-tag.ete { background: #f5e8b8; color: #8a6810; }
-.saison-tag.automne { background: #f0d8b8; color: var(--automne); }
-.saison-tag.hiver { background: #d0dee8; color: var(--hiver); }
+.saison-tag.printemps { background: color-mix(in srgb, #d8e8c8 14%, var(--paper)); color: var(--printemps); }
+.saison-tag.ete { background: color-mix(in srgb, #f5e8b8 14%, var(--paper)); color: #8a6810; }
+.saison-tag.automne { background: color-mix(in srgb, #f0d8b8 14%, var(--paper)); color: var(--automne); }
+.saison-tag.hiver { background: color-mix(in srgb, #d0dee8 14%, var(--paper)); color: var(--hiver); }
 
 /* VEILLÉES */
 .veillees-box {
-  background: linear-gradient(135deg, #f8f0fa 0%, #efdef0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #f8f0fa 14%, var(--paper)) 0%, color-mix(in srgb, #efdef0 14%, var(--paper)) 100%);
   border: 3px double var(--veillee);
   border-radius: 10px;
   padding: 20px 24px;
@@ -340,7 +340,7 @@ header.title-bar .quote {
 
 /* DATES CLÉS */
 .dates-cles-box {
-  background: linear-gradient(135deg, #fff5f5 0%, #fde0e0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fff5f5 14%, var(--paper)) 0%, color-mix(in srgb, #fde0e0 14%, var(--paper)) 100%);
   border: 2px solid var(--danger);
   border-radius: 10px;
   padding: 18px 22px;
@@ -409,12 +409,12 @@ footer {
 
 <header class="title-bar">
   <h1>📅 CALENDRIER D'ARMONIA</h1>
-  <div class="subtitle">Saisons, mois, festivals · An 1020 AR</div>
+  <div class="subtitle">Saisons, mois, festivals · An 1033 AR</div>
   <div class="quote">« Le temps a recommencé à compter le jour où la magie a disparu. Et nous, nous comptons toujours. »</div>
 </header>
 
 <div class="intro-box">
-  <p>Le calendrier d'Armonia compte les années en <strong>AR (Après Rupture)</strong>. L'an 0 fut la Rupture. L'an 1000 fut le Retour de la magie. Nous sommes en <strong>1020 AR</strong>.</p>
+  <p>Le calendrier d'Armonia compte les années en <strong>AR (Après Rupture)</strong>. L'an 0 fut la Rupture. L'an 1000 fut le Retour de la magie. Nous sommes en <strong>1033 AR</strong>.</p>
   <p>L'année s'articule autour de <strong>4 saisons</strong>, chacune dédiée à un Vent / Céleste. Chaque saison comporte <strong>3 mois</strong>. Aux jonctions de l'année — entre l'hiver et le printemps — se tiennent <strong>les Veillées</strong>, cinq jours sacrés qui honorent les cinq divinités majeures.</p>
 </div>
 
@@ -722,7 +722,7 @@ footer {
     <h3>🌹 La Procession des Roses</h3>
     <div class="date">Mois de Mémoire · Jour 7 · Tous les 10 ans · Armonia</div>
     <p>Tous les dix ans, les Roses d'Armonia organisent une <strong>procession publique</strong>. Rose-Indra y dévoile l'identité des nouvelles apprenties acceptées ce cycle. Les familles candidates n'attendent que ce jour.</p>
-    <p><em>Prochaine : 1043 AR.</em></p>
+    <p><em>Prochaine : 1036 AR.</em></p>
   </div>
 
   <div class="festival-card regional">
@@ -769,13 +769,13 @@ footer {
   </div>
 
   <div class="date-event">
-    <h3>🌹 An ~1012 AR · Mort de Julia</h3>
+    <h3>🌹 An ~1020 AR · Mort de Julia</h3>
     <p class="quand">Mois de Renaissance, jour 20 (date traditionnelle)</p>
     <p>Julia meurt en sauvant la forêt elfe. Symbole d'unité elfes-humains. La forêt est rebaptisée à son nom.</p>
   </div>
 
   <div class="date-event">
-    <h3>🏚️ An 1020 AR · L'attaque de l'orphelinat</h3>
+    <h3>🏚️ An 1033 AR · L'attaque de l'orphelinat</h3>
     <p class="quand">Mois de Cendre, jour 1 (présumé — sombre symbolisme)</p>
     <p>Premiers goblins intelligents. Début du livre 2 et de la campagne des PJ. Le « calme avant la dévastation ».</p>
   </div>

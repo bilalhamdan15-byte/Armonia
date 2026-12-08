@@ -38,7 +38,7 @@ body {
 header.title-bar {
   text-align: center;
   padding: 24px;
-  background: linear-gradient(135deg, #fffaf0 0%, #e0e8f0 50%, #fffaf0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #e0e8f0 14%, var(--paper)) 50%, color-mix(in srgb, #fffaf0 14%, var(--paper)) 100%);
   border: 3px double var(--primary);
   border-radius: 8px;
   margin-bottom: 18px;
@@ -219,7 +219,7 @@ header.title-bar .quote {
 
 /* TÉLÉPORTATION */
 .telep-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #e8d0f0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #e8d0f0 14%, var(--paper)) 100%);
   border: 3px double var(--magique);
   border-radius: 10px;
   padding: 22px;
@@ -284,7 +284,7 @@ header.title-bar .quote {
 }
 .hub-branch strong { display: block; margin-bottom: 4px; }
 .hub-branch.perdu {
-  background: #f0d0d0;
+  background: color-mix(in srgb, #f0d0d0 14%, var(--paper));
   border-color: var(--danger);
   color: var(--danger);
 }
@@ -292,7 +292,7 @@ header.title-bar .quote {
 
 /* COÛTS */
 .cout-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #fff5d0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #fff5d0 14%, var(--paper)) 100%);
   border: 2px solid var(--accent);
   border-radius: 10px;
   padding: 16px 20px;

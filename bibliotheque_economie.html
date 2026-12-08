@@ -38,7 +38,7 @@ body {
 header.title-bar {
   text-align: center;
   padding: 24px;
-  background: linear-gradient(135deg, #fffaf0 0%, #f0e0c0 50%, #fffaf0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f0e0c0 14%, var(--paper)) 50%, color-mix(in srgb, #fffaf0 14%, var(--paper)) 100%);
   border: 3px double var(--or);
   border-radius: 8px;
   margin-bottom: 18px;
@@ -104,9 +104,9 @@ header.title-bar .quote {
   text-align: center;
   box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
-.piece-card.or { border-color: var(--or); background: linear-gradient(135deg, #fffaf0 0%, #fff5d0 100%); }
-.piece-card.argent { border-color: var(--argent); background: linear-gradient(135deg, #fffaf0 0%, #f0f0f4 100%); }
-.piece-card.bronze { border-color: var(--bronze); background: linear-gradient(135deg, #fffaf0 0%, #f0e0d0 100%); }
+.piece-card.or { border-color: var(--or); background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #fff5d0 14%, var(--paper)) 100%); }
+.piece-card.argent { border-color: var(--argent); background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f0f0f4 14%, var(--paper)) 100%); }
+.piece-card.bronze { border-color: var(--bronze); background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #f0e0d0 14%, var(--paper)) 100%); }
 
 .piece-card .symbole {
   font-size: 50px;
@@ -134,7 +134,7 @@ header.title-bar .quote {
 }
 
 .conversion-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #fff5d0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #fff5d0 14%, var(--paper)) 100%);
   border: 2px solid var(--or);
   border-radius: 10px;
   padding: 16px 20px;
@@ -267,7 +267,7 @@ header.title-bar .quote {
 
 /* BANQUES */
 .banque-box {
-  background: linear-gradient(135deg, #fffaf0 0%, #e8f0e0 100%);
+  background: linear-gradient(135deg, color-mix(in srgb, #fffaf0 14%, var(--paper)) 0%, color-mix(in srgb, #e8f0e0 14%, var(--paper)) 100%);
   border: 2px solid var(--banque);
   border-radius: 10px;
   padding: 18px 22px;
