@@ -608,7 +608,7 @@ button.add-btn {
 
 <!-- CARACTÉRISTIQUES -->
 <div class="section">
-  <h2>Caractéristiques <span class="muted">(0 → +5 · LE CŒUR du perso · création : 8 pts, max +3 · monte à +5 via l'XP)</span></h2>
+  <h2>Caractéristiques <span class="muted">(0 → +5 · LE CŒUR du perso · création : 9 pts, max +3 · monte à +5 avec les niveaux)</span></h2>
   <p class="muted" style="font-size:12px;margin:0 0 10px;line-height:1.6">
     <b>FOR</b> force physique, corps-à-corps · <b>DEX</b> agilité, visée, réflexes · <b>CON</b> vigueur, santé, endurance · <b>INT</b> savoir, logique, magie · <b>SAG</b> perception, instinct, <b>volonté &amp; sang-froid</b> · <b>CHA</b> présence, social, autorité.
   </p>
@@ -658,12 +658,12 @@ button.add-btn {
     <div class="stat-block">
       <div class="stat-label">Vitalité</div>
       <div class="stat-value"><input type="number" class="stat-edit" data-key="vit_actuel" value="0" oninput="recompute()"> / <span id="vit_max">10</span></div>
-      <div class="stat-sub formula">10 + CON × 2</div>
+      <div class="stat-sub formula">10 + CON × 2 + 2 × (niveau − 1)</div>
     </div>
     <div class="stat-block">
       <div class="stat-label">Éther</div>
       <div class="stat-value"><input type="number" class="stat-edit" data-key="ether_actuel" value="3" oninput="recompute()"> / <span id="ether_max">3</span></div>
-      <div class="stat-sub formula" title="Ta réserve de magie : elle se vide quand tu lances des sorts, se recharge à 50% après 1h de repos et complètement la nuit.">3 + INT + CON · réserve de magie</div>
+      <div class="stat-sub formula" title="Ta réserve de magie : elle se vide quand tu lances des sorts, se recharge à 50% après 1h de repos et complètement la nuit.">3 + INT + CON + (niveau − 1) · réserve de magie</div>
     </div>
     <div class="stat-block">
       <div class="stat-label">Défense passive</div>
@@ -702,7 +702,7 @@ button.add-btn {
 
 <!-- COMPÉTENCES -->
 <div class="section">
-  <h2>Compétences &amp; Spécialités <span class="muted">(3 au choix · CONTEXTUEL · rangs I +1 / II +2 / III +3 · rang III via XP)</span></h2>
+  <h2>Compétences &amp; Spécialités <span class="muted">(3 au choix · CONTEXTUEL · rangs I +1 / II +2 / III +3 · tous au rang I à la création · II et III avec les niveaux)</span></h2>
   <div class="field" style="max-width:320px;margin-bottom:10px">
     <label>Filtrer par caractéristique</label>
     <select id="spec_filter" onchange="renderSpecSlots()">
@@ -737,10 +737,10 @@ button.add-btn {
 
 <!-- ATOUTS -->
 <div class="section">
-  <h2>Atouts / Spécialités <span class="muted">(+1 situationnel · 2 au départ · montent en +2/+3 via l'XP)</span></h2>
+  <h2>Atouts <span class="muted">(2 au départ, rang I · +1/+2/+3 · montent avec les points de progrès)</span></h2>
   <div id="atouts_list"></div>
-  <button class="add-btn" onclick="addAtout()">+ Ajouter une Spécialité</button>
-  <div class="muted" style="margin-top: 8px;">Pioche dans le <a href="bibliotheque_competences.html" target="_blank" style="color:var(--accent)">📚 catalogue de Spécialités</a> (jeu de hasard, affinités, régions, races, Célestes…). Une <b>Contrepartie</b> (défaut) débloque une Spécialité de plus — et quand le MJ l'invoque en jeu, tu regagnes 1 Écho. Coche « utilisé » après emploi dans la scène.</div>
+  <button class="add-btn" onclick="addAtout()">+ Ajouter un Atout</button>
+  <div class="muted" style="margin-top: 8px;">Un Atout est un trait marquant (caractère, origine, don, relation), utilisable une fois par scène (1 Écho pour le réutiliser). Coche « utilisé » après emploi.</div>
 </div>
 
 <!-- CAPACITÉS & POUVOIRS -->
@@ -773,28 +773,16 @@ button.add-btn {
   </div>
 </div>
 
-<!-- EXPÉRIENCE -->
+<!-- PROGRESSION -->
 <div class="section" style="border-left:4px solid var(--accent)">
-  <h2>💠 Expérience <span class="muted">(investis ton XP)</span></h2>
-  <div class="grid grid-3">
-    <div class="field"><label>XP gagné (total)</label><input type="number" data-key="xp_total" value="0" min="0" oninput="recomputeXP()"></div>
-    <div class="field"><label>XP dépensé</label><input type="number" data-key="xp_depense" value="0" min="0" oninput="recomputeXP()"></div>
-    <div class="field"><label>XP disponible</label><div class="stat-value" id="xp_dispo" style="font-size:22px;color:var(--accent)">0</div></div>
-  </div>
-  <div id="exp_xp_row" style="display:none;margin-top:8px;background:color-mix(in srgb, #1f2a1f 14%, var(--paper));border:1px solid #3a5a3a;border-radius:8px;padding:8px 12px;font-size:14px">
-    🗺️ <b>XP d'expéditions (carte) :</b> <span id="exp_xp_val" style="color:var(--success);font-weight:bold">0</span>
-    <button type="button" class="add-btn" style="margin-left:8px" onclick="claimExpXP()">＋ Ajouter au XP gagné</button>
+  <h2>💠 Progression <span class="muted">(niveaux 1 à 10, tout le groupe monte ensemble)</span></h2>
+  <div class="grid grid-2">
+    <div class="field"><label>Niveau</label><input type="number" data-key="niveau_perso" value="1" min="1" max="10" oninput="recompute()"></div>
+    <div class="field"><label>Points de progrès dépensés</label><div class="stat-value" id="progres_dispo" style="font-size:22px;color:var(--accent)">0 / 0</div></div>
   </div>
   <div style="margin-top:10px;font-size:13px;line-height:1.7">
-    <b>Barème d'achat :</b>
-    Spécialité rang I (+1) = <b>3 XP</b> ·
-    monter I→II (+2) = <b>5 XP</b> ·
-    monter II→III (+3) = <b>8 XP</b> ·
-    Affinité +1 = <b>4 XP</b> ·
-    <b>Caractéristique +1 = valeur visée × 5</b> (→+4 = 20, →+5 = 25) ·
-    Cap d'Écho +1 = <b>8 XP</b> ·
-    Mot / script appris = 3–8 XP.
-    <div class="muted" style="margin-top:4px">Gains typiques : 2–4 XP par session + objectifs + expéditions hors-session. Les caractéristiques sont chères et lentes (elles définissent le perso) ; les spécialités rapides et fréquentes.</div>
+    À chaque niveau : <b>+2 PV</b>, <b>+1 Éther</b> et <b>1 point de progrès</b> : +1 rang de spécialité · +1 rang d'Atout · +1 affinité · +1 caractéristique pour 2 points.
+    Aux niveaux 4, 7 et 10 : +1 aux dégâts d'arme.
   </div>
 </div>
 
@@ -1005,7 +993,7 @@ function renderSpecSlots(){
       <select class="spec-rank" data-i="${i}" onchange="onSpecChange(${i})" style="width:160px">
         <option value="1"${s.rank == 1 ? ' selected' : ''}>I · +1 formé</option>
         <option value="2"${s.rank == 2 ? ' selected' : ''}>II · +2 maîtrisé</option>
-        <option value="3"${s.rank == 3 ? ' selected' : ''}>III · +3 expert (XP)</option>
+        <option value="3"${s.rank == 3 ? ' selected' : ''}>III · +3 expert</option>
       </select>
       <span class="muted" id="spec_total_${i}" style="min-width:150px;font-size:13px"></span>`;
     cont.appendChild(row);
@@ -1360,29 +1348,6 @@ function renderEcho() {
 
 // ========== RECOMPUTE STATS ==========
 
-function readExpXP() {
-  try { return (JSON.parse(localStorage.getItem('armonia_exp_totals')) || {}).xp || 0; } catch (e) { return 0; }
-}
-function refreshExpXP() {
-  const v = readExpXP(), row = document.getElementById('exp_xp_row'), val = document.getElementById('exp_xp_val');
-  if (!row) return;
-  if (v > 0) { row.style.display = 'block'; val.textContent = v; } else { row.style.display = 'none'; }
-}
-function claimExpXP() {
-  const v = readExpXP(); if (v <= 0) return;
-  const t = document.querySelector('[data-key="xp_total"]');
-  t.value = (parseInt(t.value) || 0) + v;
-  try { const o = JSON.parse(localStorage.getItem('armonia_exp_totals')) || {}; o.xp = 0; localStorage.setItem('armonia_exp_totals', JSON.stringify(o)); } catch (e) {}
-  refreshExpXP(); recomputeXP();
-}
-function recomputeXP() {
-  const tot = parseInt(document.querySelector('[data-key="xp_total"]')?.value) || 0;
-  const dep = parseInt(document.querySelector('[data-key="xp_depense"]')?.value) || 0;
-  const el = document.getElementById('xp_dispo');
-  if (el) el.textContent = (tot - dep);
-  refreshExpXP();
-}
-
 function recompute() {
   // Read caracs
   const caracs = {};
@@ -1390,10 +1355,11 @@ function recompute() {
     caracs[input.dataset.key] = parseInt(input.value) || 0;
   });
   // Vit max
-  const vit_max = 10 + caracs.con * 2;
+  const niveau = Math.min(10, Math.max(1, parseInt(document.querySelector('[data-key="niveau_perso"]').value) || 1));
+  const vit_max = 10 + caracs.con * 2 + 2 * (niveau - 1);
   document.getElementById('vit_max').textContent = vit_max;
   // Ether max
-  const ether_max = 3 + caracs.int + caracs.con;
+  const ether_max = 3 + caracs.int + caracs.con + (niveau - 1);
   document.getElementById('ether_max').textContent = ether_max;
   // Défense
   const armure = parseInt(document.querySelector('[data-key="armure_bonus"]').value) || 0;
@@ -1404,33 +1370,34 @@ function recompute() {
   // Surcharge warning
   const sur = parseInt(document.querySelector('[data-key="surcharge"]').value) || 0;
   document.getElementById('surcharge_block').classList.toggle('warning', sur >= 4);
-  // Spécialités : somme des rangs choisis
-  let compTotal = 0;
-  let compOver = false;
-  (state.specs || []).slice(0,3).forEach(s => { if (s && s.name) compTotal += (parseInt(s.rank) || 0); });
-  if (compTotal > 5) compOver = true;
   updateSpecTotals();
 
-  // === Compteurs de points ===
-  // Caracs : 8 pts à la création, max +3 par carac (monte à +5 via XP)
+  // === Compteurs de points (création + points de progrès) ===
+  const creation = niveau === 1;
+  const capValeur = creation ? 3 : 5;
   const caracTotal = Object.values(caracs).reduce((a,b) => a + b, 0);
-  const caracOver = Object.values(caracs).some(v => v > 3);
-  updateCounter('caracs', caracTotal, 8, caracOver, 'Max +3 par carac à la création (jusqu\'à +5 via l\'XP)');
-
-  // Spécialités : ~5 pts au départ (3 au choix, +1/+2 chacune)
-  updateCounter('comp', compTotal, 5, compOver, 'Max +2/spécialité · ~5 pts au départ');
-
-  // Affinités : 6 pts à la création, max +3 par élément
+  const specs = (state.specs || []).slice(0,3).filter(s => s && s.name);
+  const compTotal = specs.reduce((a, s) => a + (parseInt(s.rank) || 0), 0);
   let affTotal = 0;
-  let affOver = false;
+  let affMax = 0;
   document.querySelectorAll('[data-affinity]').forEach(el => {
     const v = parseInt(el.value) || 0;
     affTotal += v;
-    if (v > 3) affOver = true;
+    affMax = Math.max(affMax, v);
   });
-  updateCounter('aff', affTotal, 6, affOver, 'Max +3 par élément à la création');
+  const rangs = { I: 1, II: 2, III: 3 };
+  const atoutsPlus = (state.atouts || []).reduce((a, x) => a + (x && x.nom ? (rangs[x.niveau] || 1) - 1 : 0), 0);
+  const plusCarac = Math.max(0, caracTotal - 9), plusComp = Math.max(0, compTotal - 3), plusAff = Math.max(0, affTotal - 6);
+  const depense = 2 * plusCarac + plusComp + plusAff + atoutsPlus;
+  const dansLeBudget = depense <= niveau - 1;
+  const progres = document.getElementById('progres_dispo');
+  progres.textContent = depense + ' / ' + (niveau - 1);
+  progres.style.color = dansLeBudget ? 'var(--accent)' : 'var(--danger)';
 
-  recomputeXP();
+  updateCounter('caracs', caracTotal, 9 + (dansLeBudget ? plusCarac : 0), Object.values(caracs).some(v => v > capValeur), 'Max +' + capValeur + ' par caractéristique' + (creation ? ' à la création' : ''));
+  updateCounter('comp', compTotal, 3 + (dansLeBudget ? plusComp : 0), creation && specs.some(s => parseInt(s.rank) > 1), 'Rang I seulement à la création');
+  updateCounter('aff', affTotal, 6 + (dansLeBudget ? plusAff : 0), affMax > capValeur, 'Max +' + capValeur + ' par élément' + (creation ? ' à la création' : ''));
+
   save();
 }
 
